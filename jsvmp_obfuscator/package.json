@@ -1,0 +1,16 @@
+{
+  "name": "jsvmp-obfuscator",
+  "version": "0.1.0",
+  "description": "Simple demonstration JSVMP-style obfuscator using Babel to parse input and emit a tiny VM.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "obfuscate": "node index.js"
+  },
+  "keywords": ["jsvmp", "obfuscation", "babel"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.25.0"
+  }
+}
